@@ -1,0 +1,5 @@
+print("Введите строку:")
+string = str(input())
+print("Количество символов: ", len(string) )
+print("Байтов в UTF-8: ", len(string.encode('utf-8')))
+print("Байтов в CP1251: ", len(string.encode('cp1251')))

@@ -1,0 +1,10 @@
+a = '起'
+b = 'チ'
+c = '😀'
+d = '司'
+e = 'バ'
+print(a, ord(a), len(a.encode('utf-8')))
+print(b, ord(a), len(a.encode('utf-8')))
+print(c, ord(a), len(a.encode('utf-8')))
+print(d, ord(a), len(a.encode('utf-8')))
+print(e, ord(a), len(a.encode('utf-8')))
